@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clarkher.github.io/photo-sweep-site/sitemap.xml
